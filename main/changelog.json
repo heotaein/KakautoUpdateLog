@@ -1,11 +1,27 @@
 {
     "schema":  1,
-    "updatedAt":  "2026-12-16T21:36:57+09:00",
+    "updatedAt":  "2026-12-17T08:31:18+09:00",
     "products":  {
                      "main":  {
                                   "name":  "카카오토 PRO",
-                                  "latestVersion":  "3.3.4",
+                                  "latestVersion":  "3.3.5",
                                   "entries":  [
+                                                  {
+                                                      "version":  "3.3.5",
+                                                      "date":  "2026-12-17",
+                                                      "title":  "AI 제작 추천 모델 갱신",
+                                                      "summary":  "AI 제작의 추천 모델 자동에서 복잡한 작업에 쓰는 ChatGPT 모델을 최신으로 바꿨습니다.",
+                                                      "items":  [
+                                                                    {
+                                                                        "tag":  "개선",
+                                                                        "text":  "추천 모델 자동에서 오류 찾기 등 복잡한 작업의 ChatGPT 모델을 최신으로 변경"
+                                                                    },
+                                                                    {
+                                                                        "tag":  "개선",
+                                                                        "text":  "ChatGPT로 복잡한 작업을 요청할 때의 대기 시간 단축"
+                                                                    }
+                                                                ]
+                                                  },
                                                   {
                                                       "version":  "3.3.4",
                                                       "date":  "2026-12-16",
