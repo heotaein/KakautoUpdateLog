@@ -1,11 +1,35 @@
 {
     "schema":  1,
-    "updatedAt":  "2026-12-19T01:30:58+09:00",
+    "updatedAt":  "2026-12-19T17:48:21+09:00",
     "products":  {
                      "main":  {
                                   "name":  "카카오토 PRO",
-                                  "latestVersion":  "3.3.9",
+                                  "latestVersion":  "3.3.10",
                                   "entries":  [
+                                                  {
+                                                      "version":  "3.3.10",
+                                                      "date":  "2026-12-19",
+                                                      "title":  "MuMuPlayer 최신 버전 지원",
+                                                      "summary":  "MuMuPlayer 6(안드로이드 15)을 인식하고 입력·화면 캡처가 정상 동작하도록 고쳤습니다.",
+                                                      "items":  [
+                                                                    {
+                                                                        "tag":  "기능",
+                                                                        "text":  "MuMuPlayer 6 인스턴스 자동 인식(여러 개 포함)과 켜기·끄기 지원"
+                                                                    },
+                                                                    {
+                                                                        "tag":  "안정화",
+                                                                        "text":  "MuMuPlayer에서 해상도를 읽지 못하던 문제 수정"
+                                                                    },
+                                                                    {
+                                                                        "tag":  "안정화",
+                                                                        "text":  "MuMuPlayer에서 글자 순서가 뒤섞이거나 Backspace·방향키가 잘못 들어가던 문제 수정"
+                                                                    },
+                                                                    {
+                                                                        "tag":  "안정화",
+                                                                        "text":  "MuMuPlayer에서 한글·띄어쓰기 입력과 창 최소화 중 화면 캡처 수정"
+                                                                    }
+                                                                ]
+                                                  },
                                                   {
                                                       "version":  "3.3.9",
                                                       "date":  "2026-12-19",
