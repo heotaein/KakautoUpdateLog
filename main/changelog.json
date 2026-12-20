@@ -1,11 +1,27 @@
 {
     "schema":  1,
-    "updatedAt":  "2026-12-20T11:50:29+09:00",
+    "updatedAt":  "2026-12-20T13:16:27+09:00",
     "products":  {
                      "main":  {
                                   "name":  "카카오토 PRO",
-                                  "latestVersion":  "3.3.11",
+                                  "latestVersion":  "3.3.12",
                                   "entries":  [
+                                                  {
+                                                      "version":  "3.3.12",
+                                                      "date":  "2026-12-20",
+                                                      "title":  "LDPlayer 9·MuMuPlayer 스페이스 키 수정",
+                                                      "summary":  "핸들을 지정한 키 입력과 공백 문자 입력이 두 앱플레이어에서 같은 스페이스 키로 동작하도록 고쳤습니다.",
+                                                      "items":  [
+                                                                    {
+                                                                        "tag":  "안정화",
+                                                                        "text":  "노드에 앱플레이어 창 핸들을 지정했을 때 LDPlayer 9·MuMuPlayer에서 내부키가 다른 키로 들어가던 문제 수정"
+                                                                    },
+                                                                    {
+                                                                        "tag":  "개선",
+                                                                        "text":  "LDPlayer 9·MuMuPlayer에서 공백만 넣는 문자·문자열을 스페이스 키로 보내도록 변경(줄바꿈은 엔터 키)"
+                                                                    }
+                                                                ]
+                                                  },
                                                   {
                                                       "version":  "3.3.11",
                                                       "date":  "2026-12-20",
