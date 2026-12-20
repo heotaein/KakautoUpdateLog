@@ -1,11 +1,27 @@
 {
     "schema":  1,
-    "updatedAt":  "2026-12-19T17:48:21+09:00",
+    "updatedAt":  "2026-12-20T11:50:29+09:00",
     "products":  {
                      "main":  {
                                   "name":  "카카오토 PRO",
-                                  "latestVersion":  "3.3.10",
+                                  "latestVersion":  "3.3.11",
                                   "entries":  [
+                                                  {
+                                                      "version":  "3.3.11",
+                                                      "date":  "2026-12-20",
+                                                      "title":  "LDPlayer 9 키 입력 수정",
+                                                      "summary":  "LDPlayer 9에서 내부키가 다른 키로 들어가던 문제를 고쳤습니다.",
+                                                      "items":  [
+                                                                    {
+                                                                        "tag":  "안정화",
+                                                                        "text":  "LDPlayer 9에서 내부키 SPACE·ENTER가 다른 키로 들어가 게임이 반응하지 않던 문제 수정"
+                                                                    },
+                                                                    {
+                                                                        "tag":  "안정화",
+                                                                        "text":  "LDPlayer 9에서 내부키 글자·숫자·TAB·Delete가 다른 키로 들어가던 문제 수정"
+                                                                    }
+                                                                ]
+                                                  },
                                                   {
                                                       "version":  "3.3.10",
                                                       "date":  "2026-12-19",
