@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "updatedAt":  "2027-01-01T17:36:55+09:00",
+    "updatedAt":  "2027-01-02T02:32:32+09:00",
     "products":  {
                      "main":  {
                                   "name":  "카카오토 PRO",
@@ -594,8 +594,24 @@
                               },
                      "myserver":  {
                                       "name":  "카카오토 마이서버 데스크톱",
-                                      "latestVersion":  "1.6.0",
+                                      "latestVersion":  "1.7.0",
                                       "entries":  [
+                                                      {
+                                                          "version":  "1.7.0",
+                                                          "date":  "2027-01-02",
+                                                          "title":  "보안 패치",
+                                                          "summary":  "보안 패치를 적용했습니다.",
+                                                          "items":  [
+                                                                        {
+                                                                            "tag":  "안정화",
+                                                                            "text":  "보안 패치"
+                                                                        },
+                                                                        {
+                                                                            "tag":  "개선",
+                                                                            "text":  "사용 가이드와 정책 설정 안내 문구 정리"
+                                                                        }
+                                                                    ]
+                                                      },
                                                       {
                                                           "version":  "1.6.0",
                                                           "date":  "2027-01-01",
